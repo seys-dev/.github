@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/header-narrow.webp">
-  <img src="./assets/header-wide.webp" alt="Seys Dev. Software for people who build software. Dive deeper. Reach higher. Explore further." width="100%">
+  <img src="./assets/header-wide.webp" alt="Seys Dev. Open-source tools for .NET." width="100%">
 </picture>
 </p>
 
