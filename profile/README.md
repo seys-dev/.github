@@ -5,12 +5,14 @@
 </picture>
 </p>
 
-Open-source projects for .NET by [Matthias Seys](https://dev.matthiasseys.com).
+Hi, I'm **[Matthias Seys](https://matthiasseys.com)**, a software engineer from the Kortrijk region in Belgium. Seys Dev is the home of my own projects. I like building things for other people, and I love giving them their time back.
 
-- **[Subcoris](https://subcoris.dev)** · Software quality. Integration tests that are easier to set up, and failures that are easier to investigate.
-- **[Altioris](https://altioris.dev)** · Foundations to build on. They keep their promises when something fails, is cancelled or runs at the same time.
-- **[Exoris](https://exoris.dev)** · Small libraries, each good at one thing: hiding secrets, reading SQL and JSON, and seeing what your app did.
+The ocean, the mountains and space have always fascinated me. Each of my three projects takes after one of them.
 
-All three are in development and not released yet. What you can use today is **[ProtoTest](https://github.com/MSeys/ProtoTest)**, which becomes part of Subcoris with version 1.0.
+- **[Subcoris](https://subcoris.dev)**, the ocean. Software quality for .NET, from the first test to the cause of a failure.
+- **[Altioris](https://altioris.dev)**, the mountains. The ground under a program: parts that others can build on and trust.
+- **[Exoris](https://exoris.dev)**, space. Small .NET libraries that each solve one problem well, in any project.
 
-[Engineering Journal](https://dev.matthiasseys.com/blog/) · [Email](mailto:hello@matthiasseys.com)
+All three are in development. What you can use today is **[ProtoTest](https://github.com/MSeys/ProtoTest)**, which becomes part of Subcoris with version 1.0.
+
+More about me: [matthiasseys.com](https://matthiasseys.com), and my work on [dev.matthiasseys.com](https://dev.matthiasseys.com). Questions or ideas? [hello@matthiasseys.com](mailto:hello@matthiasseys.com)
